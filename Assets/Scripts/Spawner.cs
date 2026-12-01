@@ -5,7 +5,7 @@ public class Spawner : MonoBehaviour
     public GameObject ObjectToSpawn;
     //public GameObject ObjectToSpawnDown;
 
-    [SerializeField] private float objectInterval = 1f;
+    //[SerializeField] private float objectInterval = 1f;
 
     [SerializeField] private float minPositionY = 1f;
     [SerializeField] private float maxPositionY = 2f;

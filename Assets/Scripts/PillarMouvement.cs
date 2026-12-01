@@ -2,5 +2,12 @@ using UnityEngine;
 
 public class PillarMouvement : MonoBehaviour
 {
-    [SerializeField] private float Speed = 1f;
+    [SerializeField] private float speed = 40f;
+
+    void FixedUpdate()
+    {
+        Vector3 positionPillar = transform.position;
+        positionPillar.x -= (Time.fixedDeltaTime * speed);
+        transform.position = positionPillar;
+    }
 }
