@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 198952874}
   - component: {fileID: 198952873}
   - component: {fileID: 198952877}
+  - component: {fileID: 198952878}
   m_Layer: 3
   m_Name: Link
   m_TagString: Player
@@ -150,10 +151,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.8
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 0
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -164,7 +165,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 5
 --- !u!212 &198952874
 SpriteRenderer:
   serializedVersion: 2
@@ -285,6 +286,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.2903461, y: 3.1971602}
   m_EdgeRadius: 0
+--- !u!114 &198952878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 198952872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 304b084d29db5dc4a8360cf752ba9d47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  rb: {fileID: 0}
+  forceJump: 4
 --- !u!1 &282151271
 GameObject:
   m_ObjectHideFlags: 0
@@ -315,6 +330,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   gameOverUI: {fileID: 459344505}
+  scoreText: {fileID: 0}
 --- !u!4 &282151273
 Transform:
   m_ObjectHideFlags: 0
@@ -649,6 +665,7 @@ GameObject:
   - component: {fileID: 482552693}
   - component: {fileID: 482552692}
   - component: {fileID: 482552691}
+  - component: {fileID: 482552695}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -742,6 +759,20 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &482552695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 482552690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6b1fe7dbe8a244e2844302aeb60fb7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManagerScript
+  gameOverUI: {fileID: 459344505}
+  scoreText: {fileID: 851729607}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1323,11 +1354,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5083551255342295293, guid: 2332463a1b9a6ca4fb784d7be9e18d28, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -922.4
+      value: -925.25
       objectReference: {fileID: 0}
     - target: {fileID: 5083551255342295293, guid: 2332463a1b9a6ca4fb784d7be9e18d28, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -541
+      value: -539.9
       objectReference: {fileID: 0}
     - target: {fileID: 5083551255342295293, guid: 2332463a1b9a6ca4fb784d7be9e18d28, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1402,7 +1433,7 @@ Transform:
   m_GameObject: {fileID: 1200654861}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -875, y: -540.3744, z: 0}
+  m_LocalPosition: {x: -866.4, y: -539.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1480,8 +1511,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundSpawner
   ObjectToSpawn: {fileID: 8810874668312560010, guid: 2332463a1b9a6ca4fb784d7be9e18d28, type: 3}
-  spawnIntervalInitial: 26.25
-  spawnInterval: 41.62
+  spawnIntervalInitial: 22.05
+  spawnInterval: 41.615
 --- !u!1 &1520541441
 GameObject:
   m_ObjectHideFlags: 0

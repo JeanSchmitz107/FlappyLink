@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7267073072479021122}
   - component: {fileID: 3765976909866831406}
   - component: {fileID: 3871735541034071423}
+  - component: {fileID: 3252553981836751394}
   m_Layer: 6
   m_Name: Pillars
   m_TagString: Pillar
@@ -108,6 +109,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
+--- !u!114 &3252553981836751394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2744458840349671594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6b1fe7dbe8a244e2844302aeb60fb7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManagerScript
+  gameOverUI: {fileID: 2744458840349671594}
+  scoreText: {fileID: 0}
 --- !u!1 &4628737053226244782
 GameObject:
   m_ObjectHideFlags: 0
@@ -121,7 +136,7 @@ GameObject:
   - component: {fileID: 8691819210849592049}
   m_Layer: 6
   m_Name: TopPillar
-  m_TagString: Untagged
+  m_TagString: Pillar
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -256,7 +271,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6258077861964926045}
   - component: {fileID: 7279130052667627240}
-  - component: {fileID: 1101215625948663190}
+  - component: {fileID: 5950844266606026844}
   m_Layer: 6
   m_Name: Middle
   m_TagString: Untagged
@@ -325,7 +340,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 2.732756}
   m_EdgeRadius: 0
---- !u!114 &1101215625948663190
+--- !u!114 &5950844266606026844
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -334,10 +349,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 7414276281052195186}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d6b1fe7dbe8a244e2844302aeb60fb7b, type: 3}
+  m_Script: {fileID: 11500000, guid: 0f7d942e11a1ee844a48ef9358c10278, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TriggerScoreScript
-  gameOverUI: {fileID: 7414276281052195186}
+  m_EditorClassIdentifier: Assembly-CSharp::DetectedTrigerScore
 --- !u!1 &7583593795648561379
 GameObject:
   m_ObjectHideFlags: 0
@@ -351,7 +365,7 @@ GameObject:
   - component: {fileID: 4414912136045332426}
   m_Layer: 6
   m_Name: BottomPillar
-  m_TagString: Untagged
+  m_TagString: Pillar
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

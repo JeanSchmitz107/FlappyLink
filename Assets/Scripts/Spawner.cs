@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Spawner : MonoBehaviour
 {
-    public GameObject ObjectToSpawn;
+    [SerializeField] private GameObject ObjectToSpawn;
     //public GameObject ObjectToSpawnDown;
 
     //[SerializeField] private float objectInterval = 1f;
